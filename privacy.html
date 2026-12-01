@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flint Privacy Policy</title>
+<style>
+/* VOICE plain and exact: a short legal page anyone can read in a minute
+   IDEA the support page's sibling: same dark room, same keys
+   PICTURE the answer itself, large: Flint collects nothing
+   COLOUR near-black #111113, surface #1C1C20, ink #F2F2F5, blue #5B8CFF
+   TYPE the iPhone's system face, as in the app
+   LAYOUT one reading column; the short answer in a panel at the top */
+:root{color-scheme:dark;--bg:#111113;--surface:#1C1C20;--raised:#2A2A30;--line:#34343B;--ink:#F2F2F5;--soft:#C4C4CC;--muted:#9A9AA6;--accent:#5B8CFF}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:720px;margin:0 auto;padding-inline:max(5vw,16px)}
+header{padding-top:clamp(28px,5vw,64px)}
+.back{display:inline-flex;align-items:center;min-height:44px;color:var(--muted);text-decoration:none;font-size:15px}
+.back:hover{color:var(--ink)}
+h1{font-size:clamp(32px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:8px 0 0}
+.date{color:var(--muted);margin:10px 0 0}
+.answer{background:var(--surface);border-radius:16px;padding:22px 24px;margin:28px 0 8px}
+.answer p{margin:0;font-size:19px;line-height:1.45}
+.answer strong{color:var(--accent)}
+h2{font-size:21px;line-height:1.25;margin:36px 0 10px}
+p,li{color:var(--soft)}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:1.25em}
+li{margin:6px 0}
+b{color:var(--ink);font-weight:600}
+footer{border-top:1px solid var(--line);margin-top:44px;padding-block:24px 40px;color:var(--muted);font-size:14px}
+footer p{color:var(--muted);margin:4px 0}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <a class="back" href="./">← Flint support</a>
+  <h1>Privacy policy</h1>
+  <p class="date">Effective 1 December 2026</p>
+</header>
+
+<main class="wrap">
+  <div class="answer">
+    <p><strong>Flint doesn't collect any data.</strong> It talks only to your Fire TV, on your own network. There's no account, no analytics, no advertising and no tracking, and nothing is sent to us or to anyone else.</p>
+  </div>
+
+  <h2>What stays on your iPhone</h2>
+  <p>To remember your TV between uses, Flint keeps these on your iPhone only:</p>
+  <ul>
+    <li><b>Your TV's name and network address</b>, and the favourites you add (apps, links and channels).</li>
+    <li><b>The pairing code</b> your TV gives Flint when you pair with a PIN, kept in the iPhone's Keychain.</li>
+    <li><b>A key for ADB debugging</b>, if you use it: made on your iPhone the first time, kept in the Keychain, so the TV recognises your phone.</li>
+  </ul>
+  <p>These are never uploaded. Deleting a TV in Flint (<b>Forget this TV</b>) removes its details; deleting the app removes everything.</p>
+
+  <h2>What Flint sends to your TV</h2>
+  <p>Only what it needs to control it: the keys you press, the text you type with Flint's keyboard, and the links or channels you open from favourites. These go directly from your iPhone to the TV over your local network, never through a server.</p>
+
+  <h2>Local network access</h2>
+  <p>iOS asks whether Flint may find devices on your local network. Flint uses that access only to look for Fire TVs and to talk to the one you choose.</p>
+
+  <h2>Live Activities</h2>
+  <p>While your TV is paired, Flint can show remote controls in the Dynamic Island and on the Lock Screen. Presses there go straight from your iPhone to the TV, the same way as in the app.</p>
+
+  <h2>Children</h2>
+  <p>Flint collects no information from anyone, including children under 13.</p>
+
+  <h2>Apple</h2>
+  <p>If you've chosen to share analytics or crash reports with app developers in your iPhone's settings, Apple may pass us anonymous crash and usage statistics under Apple's own privacy policy. Flint itself adds nothing to them.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will appear on this page with a new date. If Flint ever starts collecting anything, this page will say so first.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy: <a href="mailto:help@2switches.com?subject=Flint%20privacy">help@2switches.com</a></p>
+</main>
+
+<footer class="wrap">
+  <p>Flint is an independent app and isn't affiliated with or endorsed by Amazon. Fire TV is a trademark of Amazon.com, Inc. or its affiliates.</p>
+</footer>
+</body>
+</html>
